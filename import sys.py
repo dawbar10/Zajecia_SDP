@@ -1,2 +1,1 @@
-import sys
-print(sys.version)
+test = 1
